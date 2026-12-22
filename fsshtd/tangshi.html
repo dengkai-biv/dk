@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>唐诗 - 古诗词网</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .tangshi-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 300px;
+            gap: 26px;
+            align-items: start;
+        }
+        .tangshi-grid .poem-card {
+            border-left: 4px solid var(--gold);
+        }
+        @media (max-width: 900px) {
+            .tangshi-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <img src="assets/images/tsbyj.jpg.jpg" alt="唐诗意境">
+        <div class="hero-text">
+            <h1>唐诗</h1>
+            <p>大唐风骨，诗酒风流</p>
+        </div>
+    </header>
+
+    <nav class="site-nav" aria-label="主导航">
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="tangshi.html" aria-current="page" target="_self">唐诗</a></li>
+            <li><a href="songci.html" target="_self">宋词</a></li>
+            <li><a href="yuanqu.html" target="_self">元曲</a></li>
+        </ul>
+    </nav>
+
+    <main class="page-wrap tangshi-grid">
+        <section class="panel">
+            <h1>唐诗赏析</h1>
+            <div class="poem-grid">
+                <article class="poem-card">
+                    <span class="seal">唐</span>
+                    <h2>《咏鹅》</h2>
+                    <h3>骆宾王<small><sup>[2]</sup></small></h3>
+                    <p>鹅鹅鹅，曲项向天歌。<sup>[3]</sup><br>白毛浮绿水，红掌拨清波。</p>
+                </article>
+            </div>
+        </section>
+        <aside class="panel">
+            <img src="assets/images/tangshi.jpg.jpg" width="800" height="400" alt="唐诗配图" style="width:100%;height:auto;border-radius:8px;">
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <p>联系方式：180********</p>
+        <p><a href="https://snevcc.cn/" target="_blank">友情链接：遂宁工程职业学院</a></p>
+    </footer>
+
+    <a class="back-top" href="#" title="返回顶部">↑</a>
+</body>
+</html>

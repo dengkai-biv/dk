@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>注册 - 古诗词网</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .form-card h1::after {
+            content: "";
+            display: block;
+            width: 56px;
+            height: 3px;
+            margin: 10px auto 0;
+            background: var(--vermilion);
+            border-radius: 2px;
+        }
+        .form-card textarea {
+            min-height: 80px;
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <img src="assets/images/songci.jpg.jpg" alt="宋词意境">
+        <div class="hero-text">
+            <h1>加入诗词网</h1>
+            <p>与千年前的诗人，在文字里相逢</p>
+        </div>
+        <a class="header-login" href="login.html">已有账号？登录</a>
+    </header>
+
+    <nav class="site-nav" aria-label="主导航">
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="tangshi.html">唐诗</a></li>
+            <li><a href="songci.html">宋词</a></li>
+            <li><a href="yuanqu.html">元曲</a></li>
+        </ul>
+    </nav>
+
+    <main class="form-card">
+        <h1>用户注册</h1>
+        <p class="form-tip">请填写真实信息，带 * 为必填项</p>
+
+        <form action="#" method="post">
+            <div class="form-row">
+                <label for="id">账号 *</label>
+                <input id="id" type="text" placeholder="请输入不超过 8 位的字母或数字昵称" name="id" size="35">
+            </div>
+            <div class="form-row">
+                <label for="password">密码 *</label>
+                <input id="password" type="password" placeholder="请输入密码" name="password">
+            </div>
+            <div class="form-row">
+                <label for="confirm_password">确认密码 *</label>
+                <input id="confirm_password" type="password" placeholder="请确认密码" name="confirm_password">
+            </div>
+            <div class="form-row">
+                <label for="email">邮箱 *</label>
+                <input id="email" type="email" placeholder="请输入邮箱" name="email">
+            </div>
+            <div class="form-row">
+                <label for="tel">手机 *</label>
+                <input id="tel" type="tel" placeholder="请输入手机号" name="tel">
+            </div>
+            <div class="form-row">
+                <span>性别</span>
+                <div class="choice-group">
+                    <label class="choice"><input type="radio" name="gender" value="male"><span>男</span></label>
+                    <label class="choice"><input type="radio" name="gender" value="female"><span>女</span></label>
+                </div>
+            </div>
+            <div class="form-row">
+                <label for="birth">出生年月</label>
+                <input id="birth" type="date" name="birth">
+            </div>
+            <div class="form-row">
+                <span>诗词偏好</span>
+                <div class="choice-group">
+                    <label class="choice"><input type="checkbox" name="like" value="tangshi"><span>唐诗</span></label>
+                    <label class="choice"><input type="checkbox" name="like" value="songci"><span>宋词</span></label>
+                    <label class="choice"><input type="checkbox" name="like" value="yuanqu"><span>元曲</span></label>
+                    <label class="choice"><input type="checkbox" name="like" value="xiaoshuo"><span>明清小说</span></label>
+                    <label class="choice"><input type="checkbox" name="like" value="xiandai shi"><span>现代诗</span></label>
+                    <label class="choice"><input type="checkbox" name="like" value="qita"><span>其他</span></label>
+                </div>
+            </div>
+            <div class="form-row">
+                <label for="degree">学龄段</label>
+                <select id="degree" name="degree">
+                    <option value="primary">中小学</option>
+                    <option value="junior" selected>大学</option>
+                    <option value="senior">已毕业</option>
+                </select>
+            </div>
+            <div class="form-row">
+                <label for="avatar">上传头像</label>
+                <input id="avatar" type="file" name="avatar">
+            </div>
+
+            <div class="form-actions">
+                <!-- 样式引用方式三：行内样式（只用于这一处微调） -->
+                <button class="btn" type="submit" style="min-width:140px;">立即注册</button>
+                <button class="btn btn-ghost" type="reset">重置</button>
+            </div>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <p>联系方式：180********</p>
+        <p><a href="https://snevcc.cn/" target="_blank">友情链接：遂宁工程职业学院</a></p>
+    </footer>
+
+    <a class="back-top" href="#" title="返回顶部">↑</a>
+</body>
+</html>

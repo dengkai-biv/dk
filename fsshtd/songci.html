@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="zhangsan">
+    <meta name="keywords" content="古诗，诗词，历史，文化">
+    <title>宋词 - 古诗词网</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .songci-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .songci-list > .poem-card {
+            border-top: 3px solid var(--vermilion);
+        }
+        .songci-list .poem-card:hover {
+            border-top-color: var(--gold);
+        }
+        @media (max-width: 900px) {
+            .songci-list { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <img src="assets/images/songci.jpg.jpg" alt="宋词意境">
+        <div class="hero-text">
+            <h1>宋词</h1>
+            <p>一阕清词，半盏闲愁</p>
+        </div>
+    </header>
+
+    <nav class="site-nav" aria-label="主导航">
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="tangshi.html" target="_self">唐诗</a></li>
+            <li><a href="songci.html" aria-current="page" target="_self">宋词</a></li>
+            <li><a href="yuanqu.html" target="_self">元曲</a></li>
+        </ul>
+    </nav>
+
+    <main class="page-wrap">
+        <section class="panel">
+            <h1>宋词精选</h1>
+            <div class="songci-list">
+                <article class="poem-card">
+                    <span class="seal">词</span>
+                    <h2>《水调歌头·明月几时有》</h2>
+                    <h3>苏轼</h3>
+                    <p>明月几时有？把酒问青天。<br>不知天上宫阙，今夕是何年。</p>
+                </article>
+
+                <article class="poem-card">
+                    <span class="seal">词</span>
+                    <h2>《声声慢·寻寻觅觅》</h2>
+                    <h3>李清照</h3>
+                    <p>寻寻觅觅，冷冷清清，凄凄惨惨戚戚。<br>乍暖还寒时候，最难将息。</p>
+                </article>
+
+                <article class="poem-card">
+                    <span class="seal">词</span>
+                    <h2>《破阵子·为陈同甫赋壮词以寄之》</h2>
+                    <h3>辛弃疾</h3>
+                    <p>醉里挑灯看剑，梦回吹角连营。<br>八百里分麾下炙，五十弦翻塞外声。</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a href="index.html">
+            <img src="assets/images/songci.jpg.jpg" width="600" height="200" alt="返回首页">
+        </a>
+        <p>联系方式：180********</p>
+        <p><a href="https://snevcc.cn/" target="_blank">友情链接：遂宁</a></p>
+    </footer>
+
+    <a class="back-top" href="#" title="返回顶部">↑</a>
+</body>
+</html>

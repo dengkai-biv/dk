@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>登录 - 古诗词网</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .login-card {
+            width: min(460px, 92%);
+            margin: 40px auto 70px;
+            padding: 36px;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: var(--white);
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+        .login-card h1 {
+            margin-bottom: 10px;
+            letter-spacing: .2em;
+        }
+        .login-card .form-row {
+            grid-template-columns: 80px 1fr;
+        }
+        .login-card .back-link {
+            display: inline-block;
+            margin-top: 18px;
+            color: var(--ink-soft);
+            font-family: var(--kai);
+        }
+        .login-card .back-link:hover {
+            color: var(--vermilion);
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <img src="assets/images/banner.JPG.jpg" alt="古诗词网">
+        <div class="hero-text">
+            <h1>欢迎回来</h1>
+            <p>一入诗词门，便是读书人</p>
+        </div>
+    </header>
+
+    <nav class="site-nav" aria-label="主导航">
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="tangshi.html">唐诗</a></li>
+            <li><a href="songci.html">宋词</a></li>
+            <li><a href="yuanqu.html">元曲</a></li>
+        </ul>
+    </nav>
+
+    <main class="login-card">
+        <h1>登录</h1>
+        <p class="form-tip">输入昵称，继续你的诗词之旅</p>
+        <form action="#" method="post">
+            <div class="form-row">
+                <label for="nickname">昵称</label>
+                <input id="nickname" type="text" name="nickname" placeholder="请输入昵称">
+            </div>
+            <div class="form-actions">
+                <button class="btn" type="submit">登录</button>
+                <a class="btn btn-ghost" href="register.html">去注册</a>
+            </div>
+        </form>
+        <a class="back-link" href="index.html">返回首页</a>
+    </main>
+
+    <footer class="site-footer">
+        <p>联系方式：180********</p>
+        <p><a href="https://snevcc.cn/" target="_blank">友情链接：遂宁工程职业学院</a></p>
+    </footer>
+
+    <a class="back-top" href="#" title="返回顶部">↑</a>
+</body>
+</html>

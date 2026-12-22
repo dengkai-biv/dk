@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>元曲 - 古诗词网</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .yuanqu-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .yuanqu-list .poem-card {
+            border-left: 4px solid var(--vermilion);
+        }
+        .yuanqu-list .poem-card:nth-child(even) {
+            border-left-color: var(--gold);
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <img src="assets/images/yuanqu.jpg.jpg" alt="元曲意境">
+        <div class="hero-text">
+            <h1>元曲</h1>
+            <p>曲尽人间事，词穷天地情</p>
+        </div>
+    </header>
+
+    <nav class="site-nav" aria-label="主导航">
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="tangshi.html" target="_self">唐诗</a></li>
+            <li><a href="songci.html" target="_self">宋词</a></li>
+            <li><a href="yuanqu.html" aria-current="page" target="_self">元曲</a></li>
+        </ul>
+    </nav>
+
+    <main class="page-wrap">
+        <section class="panel">
+            <h1>元曲精选</h1>
+            <div class="yuanqu-list">
+                <article class="poem-card">
+                    <span class="seal">曲</span>
+                    <h2>《天净沙·秋思》</h2>
+                    <h3>马致远</h3>
+                    <p>枯藤老树昏鸦，小桥流水人家，古道西风瘦马。<br>夕阳西下，断肠人在天涯。</p>
+                </article>
+
+                <article class="poem-card">
+                    <span class="seal">曲</span>
+                    <h2>《山坡羊·潼关怀古》</h2>
+                    <h3>张养浩</h3>
+                    <p>峰峦如聚，波涛如怒，山河表里潼关路。<br>兴，百姓苦；亡，百姓苦。</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a href="index.html">
+            <img src="assets/images/yuanqu.jpg.jpg" width="600" height="300" alt="返回首页">
+        </a>
+        <p>联系方式：180********</p>
+        <p><a href="https://snevcc.cn/" target="_blank">友情链接：遂宁</a></p>
+    </footer>
+
+    <a class="back-top" href="#" title="返回顶部">↑</a>
+</body>
+</html>
